@@ -1,5 +1,3 @@
-# Notes on Late 2026 Rhakhis development round
-
 These are some notes on what has been fixed or changed in this round of development.
 
 ## Updated core libraries
