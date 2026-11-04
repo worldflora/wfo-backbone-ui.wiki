@@ -22,5 +22,20 @@ This checking has been tightened up as some duplicates above species level were 
 
 [Issue:148](https://github.com/worldflora/wfo-backbone-ui/issues/148)
 
+## Polynomial names now render correctly
+
+There was a bug in that names of __taxa__ with more than three name parts were rendering in the wrong order. 
+
+For example:
+
+`Rhododendron dilatatum var. ookuemontanum subsp. satsumense f. ookuemontanum Minamit` 
+
+It now renders like this:
+
+`Rhododendron dilatatum subsp. satsumense var. ookuemontanum f. ookuemontanum Minamit` 
+
+This is obviously only for __taxa__ and based on the placement of __names__ which are made up of only three words under the code!
+
+[Issue: 164](https://github.com/worldflora/wfo-backbone-ui/issues/164)
 
  
