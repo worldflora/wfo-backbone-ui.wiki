@@ -10,6 +10,8 @@ The box that displays homotypic names is now sensitive to whether the ranks of t
 
 It was only possible to create basionym links to names below the level through the interface. This has been fixed so that names above species level can link to other names above species level and names at and below species level can link to each other as basionyms. Worth remembering (I had forgotten) that this linking mechanism is also sensitive to the __year__ field in each name. It won't let you set a name as a basionym of another name if the basionym has a higher value in the year field. If the name you want isn't appearing in the list then check the publication year fields. If either of the names have a blank year field then you can make the link but if you know the two names have this relationship you probably also know their years of publication and can enter this!
 
+[Issue:168](https://github.com/worldflora/wfo-backbone-ui/issues/168)
+
 
 
  
