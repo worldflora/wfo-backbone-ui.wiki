@@ -1,4 +1,6 @@
-These are some notes on what has been fixed or changed in [this round of development](https://github.com/worldflora/wfo-backbone-ui/milestone/12).
+These are some notes on what has been fixed or changed in [this round of development](https://github.com/worldflora/wfo-backbone-ui/milestone/12). 
+
+__These are not on the live system yet. This message will be removed when code is deployed__
 
 ## Updated core libraries
 
@@ -12,6 +14,13 @@ It was only possible to create basionym links to names below the level through t
 
 [Issue:168](https://github.com/worldflora/wfo-backbone-ui/issues/168)
 
+## Improved checking on new name creation
+
+When adding a new name to Rhakhis it runs checks to find homonyms. These are designed to prevent the creation of duplicates. The user has the confirm that they __really_ want to create another homonym. 
+
+This checking has been tightened up as some duplicates above species level were getting through. Now accounts for known rank names and abbreviations included in the new name string, both when looking for duplicates and when setting the rank of the newly created name.
+
+[Issue:148](https://github.com/worldflora/wfo-backbone-ui/issues/148)
 
 
  
