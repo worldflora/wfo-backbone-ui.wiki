@@ -1,4 +1,4 @@
-These are some notes on what has been fixed or changed in this round of development.
+These are some notes on what has been fixed or changed in [this round of development](https://github.com/worldflora/wfo-backbone-ui/milestone/12).
 
 ## Updated core libraries
 
