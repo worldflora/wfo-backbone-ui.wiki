@@ -38,4 +38,10 @@ This is obviously only for __taxa__ and based on the placement of __names__ whic
 
 [Issue: 164](https://github.com/worldflora/wfo-backbone-ui/issues/164)
 
- 
+## Full synonymy modal dialogue now shows name status
+
+<img width="836" height="692" alt="image" src="https://github.com/user-attachments/assets/a6a51c07-a895-46c5-8d2e-1af079bd7cfb" />
+
+There was a request to show the nomenclatural status of names in the full synonymy popup. This has been added. Additionally, by popular request, these names are colour coded.
+
+[Issue: 173](https://github.com/worldflora/wfo-backbone-ui/issues/173)
