@@ -45,3 +45,10 @@ There was a request to show the nomenclatural status of names in the full synony
 <img width="836" height="692" alt="image" src="https://github.com/user-attachments/assets/a6a51c07-a895-46c5-8d2e-1af079bd7cfb" />
 
 [Issue: 173](https://github.com/worldflora/wfo-backbone-ui/issues/173)
+
+## Activity tracker now does six month intervals
+
+Reporting on user activity by six month interval coincides with the data release schedule.
+
+[Issue: ](https://github.com/worldflora/wfo-backbone-ui/issues/174)
+
