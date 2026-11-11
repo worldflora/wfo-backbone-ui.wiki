@@ -50,12 +50,18 @@ There was a request to show the nomenclatural status of names in the full synony
 
 Reporting on user activity by six month interval coincides with the data release schedule.
 
-[Issue: ](https://github.com/worldflora/wfo-backbone-ui/issues/174)
+[Issue: 174](https://github.com/worldflora/wfo-backbone-ui/issues/174)
 
 ## Curatorial team display added
 
 Some TENs have created quite complex authorisation hierarchies. There is now a little green [ct] badge on the Editors box for taxa of the ranks: order, family, subfamily, tribe, genus and subgenus. Clicking on this badge will display a modal dialogue that lists all the taxa with curators assign at and below this taxon. This should make managing larger __curatorial teams__ a little easier.
 
 <img width="874" height="731" alt="image" src="https://github.com/user-attachments/assets/262e1ac9-0d19-4e4f-ae1e-2b38a5b14e11" />
+
+[Issue: 176](https://github.com/worldflora/wfo-backbone-ui/issues/176)
+
+## Tooltips added to synonym badges
+
+Clicking on the badges on the synonyms box enables the display of a full synonymy (heterotypic/homotypic) and bulk moving of the synonyms. These features were hidden but there are not tool tips on the badges to describe their functions.
 
 
