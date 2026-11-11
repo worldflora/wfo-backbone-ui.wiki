@@ -52,3 +52,10 @@ Reporting on user activity by six month interval coincides with the data release
 
 [Issue: ](https://github.com/worldflora/wfo-backbone-ui/issues/174)
 
+## Curatorial team display added
+
+Some TENs have created quite complex authorisation hierarchies. There is now a little green [ct] badge on the Editors box for taxa of the ranks: order, family, subfamily, tribe, genus and subgenus. Clicking on this badge will display a modal dialogue that lists all the taxa with curators assign at and below this taxon. This should make managing larger __curatorial teams__ a little easier.
+
+<img width="874" height="731" alt="image" src="https://github.com/user-attachments/assets/262e1ac9-0d19-4e4f-ae1e-2b38a5b14e11" />
+
+
