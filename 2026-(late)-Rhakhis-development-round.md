@@ -64,4 +64,9 @@ Some TENs have created quite complex authorisation hierarchies. There is now a l
 
 Clicking on the badges on the synonyms box enables the display of a full synonymy (heterotypic/homotypic) and bulk moving of the synonyms. These features were hidden but there are not tool tips on the badges to describe their functions.
 
+## Bug in placement of quadrinomials fixed
+
+There was a bug that prevented varieties (and other lower ranks) being added to subspecies (other than the autonym) through the interface. This has been fixed now. You can create Psychotria capensis subsp. riparia var. puberula (E.M.A.Petit) Verdc. if you want to!
+
+
 
