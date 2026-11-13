@@ -68,5 +68,12 @@ Clicking on the badges on the synonyms box enables the display of a full synonym
 
 There was a bug that prevented varieties (and other lower ranks) being added to subspecies (other than the autonym) through the interface. This has been fixed now. You can create Psychotria capensis subsp. riparia var. puberula (E.M.A.Petit) Verdc. if you want to!
 
+## Buttons to move taxonomic references
 
+When a new taxonomic treatment becomes a preferred taxonomic source the existing one needs to be moved to the "Other treatments" box. This was possible through a convoluted process of adding and removing references with the same URL. It has now been simplified with the addition of buttons on the edit modal dialogue.
+
+<img width="832" height="529" alt="image" src="https://github.com/user-attachments/assets/ffb1cd48-50aa-4544-8ae4-58158f049c06" />
+ 
+
+[Issue: 142](https://github.com/worldflora/wfo-backbone-ui/issues/142)
 
