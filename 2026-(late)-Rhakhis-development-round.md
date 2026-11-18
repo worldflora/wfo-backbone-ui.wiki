@@ -1,6 +1,6 @@
 These are some notes on what has been fixed or changed in [this round of development](https://github.com/worldflora/wfo-backbone-ui/milestone/12). 
 
-__These are not on the live system yet. This message will be removed when code is deployed__
+These changes were deployed 18th November 2026
 
 ## Updated core libraries
 
