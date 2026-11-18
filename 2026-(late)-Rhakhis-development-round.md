@@ -77,3 +77,8 @@ When a new taxonomic treatment becomes a preferred taxonomic source the existing
 
 [Issue: 142](https://github.com/worldflora/wfo-backbone-ui/issues/142)
 
+## Stats on placement changes
+
+We track placement changes between each data release. These are now exported as a stats table that can be downloaded in the data section.
+
+
